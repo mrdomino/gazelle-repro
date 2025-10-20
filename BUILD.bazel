@@ -1,0 +1,8 @@
+load("@gazelle//:def.bzl", "gazelle")
+
+alias(
+    name = "go",
+    actual = "@rules_go//go:go",
+)
+
+gazelle(name = "gazelle")

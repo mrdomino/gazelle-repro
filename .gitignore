@@ -1,0 +1,4 @@
+/bazel-bin
+/bazel-gazelle-repro
+/bazel-out
+/bazel-testlogs
